@@ -12,7 +12,7 @@ const onest = Onest({
 export const metadata: Metadata = {
   title: "MindSpace",
   description:
-    "MindSpace is an AI-powered tool that provides photographic memory for every meeting, generating summaries better than your own notes.",
+    "MindSpace is an AI tool that provides photographic memory for every meeting, generating summaries better than your own notes.",
   icons: {
     icon: "/mindspace.png",
   },
